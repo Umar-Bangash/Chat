@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "197341905436",
+    "project_id": "demochat-d8954",
+    "storage_bucket": "demochat-d8954.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:197341905436:android:9af9aa113c733edceb55d9",
+        "android_client_info": {
+          "package_name": "com.example.demo_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPJAsvz5aqE8pdlirf2f2ZGz_qZy31DOE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
